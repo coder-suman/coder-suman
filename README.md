@@ -67,9 +67,9 @@ Implemented core Java algorithms and strengthened problem-solving skills on real
 ## 📊 GitHub Stats
  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Coder-suman&theme=dark&include_all_commits=true&show_icons=true" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Coder-suman&theme=dark&include_all_commits=true&show_icons=true" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=Coder-suman&theme=dark" alt="GitHub streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Coder-suman&theme=dark&layout=compact" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Coder-suman&theme=dark&layout=compact" alt="Top languages" />
 </p>
  
 ---
