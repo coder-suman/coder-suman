@@ -1,13 +1,18 @@
-# Hi 👋, I'm Suman Bajani
+# Suman Bajani
  
-### Software Developer | Java • Android • Python
+### Software Developer | Java, Android and Python
  
-I'm an MCA student at Brainware University and a BCA graduate (CGPA 9.69). I enjoy building practical applications that solve real problems, especially with Java.
+I am a Software Developer with a strong foundation in Java, Object-Oriented Programming, and Data Structures and Algorithms. I am currently pursuing a Master of Computer Applications (MCA) at Brainware University, where I also completed my Bachelor of Computer Applications (BCA).
  
-- 🔭 Recent project: **GreenGrow Hub**, a farming guide app for paddy farmers
-- 🌱 Growing my skills in **Core Java, Collections and backend development**
-- 💼 Looking for **entry-level Java / Software Developer** opportunities
-- 📫 Reach me at **sumanbajani2003@gmail.com**
+My experience includes a Java development internship at Code Alpha and building GreenGrow Hub, an Android application that supports paddy farmers in making crop-related decisions. I am focused on strengthening my skills in Core Java and backend development, and I am seeking an entry-level opportunity where I can build reliable, practical software.
+ 
+## 🎯 Areas of Interest
+ 
+- Core Java and Collections
+- Backend development
+- Android application development
+- Data Structures and Algorithms
+- IoT and machine learning applications
  
 ## 🌐 Connect with Me
  
